@@ -1,2 +1,0 @@
-﻿# Roomly
-link preview : https://rifqyhadisalman-ops.github.io/Roomly/
